@@ -8,7 +8,7 @@ export default function About() {
       <div className="text-2xl text-center mt-40 p-2">
         <p>
           Dev by <a href="https://github.com/Fantomiald">@Fantomiald</a> and{' '}
-          <a href="https://github.com/Lachetquentin">@Ushysder</a>
+          <a href="https://github.com/QuentinPN">@Ushysder</a>
         </p>
       </div>
 
