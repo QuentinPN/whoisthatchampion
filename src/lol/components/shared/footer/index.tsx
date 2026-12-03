@@ -6,7 +6,7 @@ const Footer = () => {
       <div className="w-full flex justify-center text-center items-center my-[32px]">
         <a
           className="beaufort uppercase text-[16px]"
-          href="https://github.com/Lachetquentin/whoisthatchampion"
+          href="https://github.com/QuentinPN/whoisthatchampion"
         >
           Github
         </a>
